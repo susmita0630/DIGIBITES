@@ -1,0 +1,23 @@
+<svg width="85" height="85" viewBox="0 0 85 85" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2_1306)">
+<rect width="120" height="120" rx="9" fill="#1E661E"/>
+<g filter="url(#filter0_d_2_1306)">
+<circle cx="24.7337" cy="89.0061" r="52.4192" fill="#90EE90" fill-opacity="0.29" shape-rendering="crispEdges"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_2_1306" x="-42.6855" y="21.5869" width="134.838" height="134.838" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2_1306"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2_1306" result="shape"/>
+</filter>
+<clipPath id="clip0_2_1306">
+<rect width="85" height="85" rx="9" fill="white"/>
+</clipPath>
+</defs>
+</svg>
